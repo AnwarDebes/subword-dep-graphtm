@@ -1,0 +1,10 @@
+{
+  "experiment": "paper_a_r8",
+  "dataset": "R8",
+  "seed": 789,
+  "best_test_accuracy": 95.11192325262677,
+  "graph_build_time": 24.817795753479004,
+  "vocab_size": 5000,
+  "n_classes": 8,
+  "total_time": 933.7302222251892
+}

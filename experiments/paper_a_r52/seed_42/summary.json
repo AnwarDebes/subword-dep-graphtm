@@ -1,0 +1,10 @@
+{
+  "experiment": "paper_a_r52",
+  "dataset": "R52",
+  "seed": 42,
+  "best_test_accuracy": 89.25233644859813,
+  "graph_build_time": 29.43803906440735,
+  "vocab_size": 5000,
+  "n_classes": 52,
+  "total_time": 1521.8539621829987
+}

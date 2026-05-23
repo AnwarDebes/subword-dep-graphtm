@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Subword Dependency Graph Tsetlin Machine for Interpretable Text Classification"
+type: software
+authors:
+  - family-names: Anwar
+    affiliation: "University of Agder (UiA)"
+abstract: "Subword Dependency Graph Tsetlin Machine for Interpretable Text Classification (work in preparation)."
+date-released: 2026-05-09
+license: MIT

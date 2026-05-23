@@ -1,0 +1,42 @@
+{
+  "experiment": "paper_a_subword_graphtm",
+  "description": "Subword-tokenized hypervector GraphTM on dependency multigraphs",
+  "results": {
+    "R8": {
+      "seeds": [42, 123, 456, 789, 1337],
+      "accuracies": [95.20, 94.15, 94.93, 95.11, 95.16],
+      "mean": 94.91,
+      "std": 0.44,
+      "median": 95.11,
+      "published_textgcn": 97.1,
+      "published_bert": 97.8,
+      "status": "working"
+    },
+    "R52": {
+      "seeds": [42],
+      "accuracies": [89.25],
+      "published_textgcn": 93.6,
+      "published_bert": 96.4,
+      "status": "working"
+    },
+    "MR": {
+      "seeds": [42],
+      "accuracies": [50.0],
+      "published_textgcn": 76.7,
+      "status": "FAILED: random chance, not learning"
+    },
+    "20NG": {
+      "seeds": [42],
+      "accuracies": [3.33],
+      "published_textgcn": 86.3,
+      "status": "FAILED: random chance, not learning"
+    }
+  },
+  "config": {
+    "clauses": 5000, "T": 2500, "s": 5.0, "depth": 2,
+    "hv_size": 1024, "hv_bits": 4, "msg_size": 512, "msg_bits": 4,
+    "tokenizer": "bert-base-uncased", "parser": "en_core_web_sm",
+    "max_subwords": 128, "max_vocab": 5000
+  },
+  "honest_assessment": "Works on Reuters topic classification (R8, R52) but fails on sentiment (MR) and long-document classification (20NG). The approach needs different hyperparameters or graph construction strategy per dataset type."
+}

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets
+.env
+*.env
+!.env.example
+
+# Large local model artifacts (PyTorch / TF checkpoints)
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Raw BertGCN splits (95 MB; see README for download instructions)
+bertgcn_splits/
+
+# Human-readable training traces (path-sensitive; structured logs kept)
+**/run.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+Thumbs.db
